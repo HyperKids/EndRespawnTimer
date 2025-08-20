@@ -1,0 +1,4 @@
+name: EndRespawnTimer
+version: '1.0-SNAPSHOT'
+main: gg.iyk.endrespawntimer.EndRespawnTimer
+api-version: '1.21'
